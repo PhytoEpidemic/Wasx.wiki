@@ -42,7 +42,7 @@ function love.update(dt)
 	if Player.Input.useGamepad then
 		Player.Rotation = action.turn
 	else
-		--You can make other controls for when there is no Gamepad being used
+		--You can make other controls for when there is no Gamepad being used.
 		--e.g. make the Player look at the mouse cursor.
 	end
 
