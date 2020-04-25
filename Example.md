@@ -21,9 +21,11 @@ function love.load()
 	--Input:loadKeyMappings("KeyMappings","default")
 
 	Player.Input = Input
+
 end
 
 function love.update(dt)
+
 	Player.Input:updateData()
 	local action = Player.data
 	
@@ -43,9 +45,12 @@ function love.update(dt)
 		--You can make other controls for when there is no Gamepad being used
 		--e.g. make the Player look at the mouse cursor.
 	end
+
 end
 
 function love.draw()
+
 	--Use your imagination.
+
 end
 ```
