@@ -26,7 +26,7 @@ end
 
 function love.update(dt)
 
-	Player.Input:updateData()
+	Player.Input:updateData(dt)
 	local action = Player.data
 	
 	Player.x = Player.x+action.move.x
@@ -38,6 +38,7 @@ function love.update(dt)
 
 	if action.mainWeapon > 0.5 then
 		--Shoot!
+		Player.Input:vibrate({1, 0, 0.2}, {1, 0.5, 0.2}, "shooting")
 	end
 	if Player.Input.useGamepad then
 		Player.Rotation = action.turn
