@@ -22,4 +22,6 @@ TorS = "trigger" or "stick"
 output = -- See Input:mapKeyAnalog() usage
 
 var, info = -- See Input:index() usage.
+
+left, right, tag = -- See Wasx.help("vibrate")
 ```
